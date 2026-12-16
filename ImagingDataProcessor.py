@@ -115,10 +115,10 @@ if __name__ == '__main__':
     data_processor = ImagingDataProcessor(
     input_file='data.csv',
     selected_col = ['col_M01', 'col_M02', 'col_M03']
-)
+    )
 
-df_log10 = data_processor.get_data_frame()
+    df_log10 = data_processor.get_data_frame()
 
-data_processor.save_df(
-    out_file = 'processed_file'
-)
+    data_processor.save_df(
+        out_file = 'processed_file'
+    )

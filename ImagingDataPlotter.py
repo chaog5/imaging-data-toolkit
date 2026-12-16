@@ -76,13 +76,13 @@ class ImagingDataPlotter:
         self.figure.savefig(self.out_file, dpi=self.dpi, bbox_inches=self.bbox_inches)
 
         def __str__(self):
-        cols = ','.join(self.selected_column)
-        status = 'figure created' if self.figure is not None else 'Figure not generated yet'
+            cols = ','.join(self.selected_column)
+            status = 'figure created' if self.figure is not None else 'Figure not generated yet'
 
-        return(
-            f'{type(self).__name__}: {len(self.df)} rows, '
-            f'plotting[{cols}] ({status})'
-        )
+            return(
+                f'{type(self).__name__}: {len(self.df)} rows, '
+                f'plotting[{cols}] ({status})'
+            )
 
     def __repr__(self):
         return(

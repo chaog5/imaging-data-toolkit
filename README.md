@@ -41,4 +41,6 @@ imaging-data-toolkit/
 └── README.md
 ```
 
-
+## Author
+Chao Gao, PhD (in chemistry)
+[![GitHub](https://img.shields.io/badge/GitHub-@chaog5-blue?style=flat&logo=github)](https://github.com/chaog5)
